@@ -1,1 +1,5 @@
-# iidx_tick
+# tick_iidx
+Tools to replace bottom PASELI text to current time.
+
+## Usage
+spice64.exe -k tick_iidx.dll
